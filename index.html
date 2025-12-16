@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction App</title>
+</head>
+<body>
+    <h1>Model Prediction</h1>
+
+    <form action="/predict" method="post">
+        <label>Feature 1:</label>
+        <input type="number" step="any" name="feature1" required><br><br>
+
+        <label>Feature 2:</label>
+        <input type="number" step="any" name="feature2" required><br><br>
+
+        <label>Feature 3:</label>
+        <input type="number" step="any" name="feature3" required><br><br>
+
+        <!-- Add more input fields as needed -->
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction_text %}
+        <h2>{{ prediction_text }}</h2>
+    {% endif %}
+</body>
+</html>
